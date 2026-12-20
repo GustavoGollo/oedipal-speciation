@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+authors:
+  - family-names: "Gollo"
+    given-names: "Gustavo"
+title: "Oedipal speciation: parental imprinting as a conditional accelerator of sympatric speciation"
+version: "1.0.0"
+date-released: 2026-12-20
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Gollo"
+      given-names: "Gustavo"
+  title: "Oedipal speciation: parental imprinting as a conditional accelerator of sympatric speciation"
+  year: 2026
+  note: "Submitted"
